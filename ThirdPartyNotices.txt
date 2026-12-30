@@ -1,0 +1,10 @@
+SpeakFix — original integration for this user's local use.
+Third-party resources, unmodified:
+- Vosk API 0.3.45 (Apache-2.0): https://github.com/alphacep/vosk-api ; https://pypi.org/project/vosk/0.3.45/ . Model small-en-us-0.15 (Apache-2.0), copyright Alpha Cephei, original archive https://alphacephei.com/vosk/models/vosk-model-small-en-us-0.15.zip ; SHA-256 30f26242c4eb449f948e42cb302dd7a686cb29a3423a8367f99ff41780942498 . Model README included, Apache license in licenses.
+- LanguageTool 6.6 (LGPL-2.1-or-later, component notices in vendor/LanguageTool-6.6/COPYING.txt and third-party-licenses): https://languagetool.org/download/LanguageTool-6.6.zip ; corresponding source https://github.com/languagetool-org/languagetool/tree/v6.6 .
+- Eclipse Temurin OpenJDK JRE 17.0.21.1+2 (GPLv2 + Classpath Exception; component license texts in vendor/jdk-17.0.21.1+2-jre/legal): https://adoptium.net/temurin/releases/ ; official binary API https://api.adoptium.net/v3/binary/latest/17/ga/windows/x64/jre/hotspot/normal/eclipse ; exact release source and build assets https://github.com/adoptium/temurin17-binaries/releases/tag/jdk-17.0.21.1%2B2 .
+- PySide6/shiboken6 6.10.2 (LGPLv3/GPLv3, dynamic Qt libraries): https://code.qt.io/cgit/pyside/pyside-setup.git/tag/?h=v6.10.2 ; corresponding Qt source https://download.qt.io/archive/qt/6.10/6.10.2/single/qt-everywhere-src-6.10.2.tar.xz ; https://doc.qt.io/qt-6/licensing.html . Qt DLLs are separately shipped in _internal and are not locked.
+- sounddevice 0.5.5 (MIT): https://github.com/spatialaudio/python-sounddevice ; PortAudio (MIT): https://github.com/PortAudio/portaudio . PortAudio library is separately shipped in _internal/_sounddevice_data.
+- PyInstaller 6.18.0 (GPL with bootloader exception): https://github.com/pyinstaller/pyinstaller/tree/v6.18.0 .
+- Python 3.12.16 (PSF): https://www.python.org/downloads/ ; https://github.com/python/cpython/tree/v3.12.16 .
+Remaining dependency notices and installed distribution license texts are copied into licenses. The independently installed system voice Microsoft Zira Desktop is a Windows component and is not redistributed.
